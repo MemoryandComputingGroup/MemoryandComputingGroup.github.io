@@ -103,7 +103,7 @@ export const siteContent = {
       kind: "student", name: "Chenyang Li", role: "Doctoral student", affiliation: "Memory and Computing Group · Fudan University", image: "assets/images/people/chenyang-li.jpg", alt: "Portrait of Chenyang Li", email: "xumengzhang@fudan.edu.cn", emailLabel: "Group contact email",
       sections: [
         { heading: "Introduction", type: "biography", entries: [
-          "Chenyang Li is a doctoral student in the Memory and Computing Group at Fudan University. Their coauthored publications include work on a network-on-chip spiking architecture for spike sorting, an RRAM-based spiking processor, and low-leakage digital circuits. The interests below are illustrative topics based on that published work."
+          "Chenyang Li is a doctoral student in the Memory and Computing Group at Fudan University. His research interests include work on a network-on-chip spiking architecture for spike sorting, an RRAM-based spiking processor, and low-leakage digital circuits."
         ] },
         { heading: "Research interests", type: "list", entries: [
           "Spiking neural network processors and on-chip communication",
