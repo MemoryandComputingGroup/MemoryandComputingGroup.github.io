@@ -14,7 +14,7 @@ import webbrowser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-GROUPS = ["Postdoctoral Researchers", "Doctoral Students", "Graduate Students", "Alumni"]
+GROUPS = ["Postdoctoral Researchers", "Doctoral Students", "Master's Students", "Alumni"]
 MARKER = "// Automatically added profile card translations."
 
 
@@ -80,7 +80,7 @@ def main():
     role_options = {
         "Postdoctoral Researchers": [("Postdoctoral researcher", "博士后研究人员")],
         "Doctoral Students": [("Doctoral student", "博士研究生")],
-        "Graduate Students": [("Master's student", "硕士研究生"), ("Graduate student", "研究生")],
+        "Master's Students": [("Master's student", "硕士研究生"), ("Graduate student", "研究生")],
         "Alumni": [("Alumnus / alumna", "校友")],
     }
     options = role_options[group]

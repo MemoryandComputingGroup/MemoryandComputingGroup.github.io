@@ -77,7 +77,7 @@ const zhText = {
   "Postdoctoral Application + University + Full Name": "博后申请+学校+本人姓名",
   "← Back to Join us": "← 返回加入我们",
   "Doctoral Students": "博士研究生",
-  "Graduate Students": "研究生",
+  "Master's Students": "硕士研究生",
   "Alumni": "往届成员",
   "View profile": "查看个人简介",
   "Ming Liu": "刘明",
@@ -233,6 +233,9 @@ const zhContent = {
     },
   ],
   profiles: {
+    person_jiwei_li: {"name": "李继伟", "role": "硕士研究生", "alt": "李继伟肖像", "sections": [{"entries": ["李继伟现为复旦大学存储与计算课题组（Memory and Computing Group）硕士研究生。", "他于2024年在西北工业大学获得材料科学与工程的工学学士学位。", "他于2025年开始在复旦大学攻读硕士学位。"]}, {"entries": ["神经形态器件与集成"]}]},
+    person_liming_liu: {"name": "刘力铭", "role": "硕士研究生", "alt": "刘力铭肖像", "sections": [{"entries": ["刘力铭现就读于复旦大学集成电路与微纳电子创新学院，本科专业为电子信息工程。", "目前，他主要研究氧化铪（HfO₂）基阻变存储器（RRAM），开展 TiN/HfO₂/Ru 等器件的磁控溅射制备与直流、脉冲电学测试。并关注如何将器件实验结果用于忆阻器阵列的读写电路设计。"]}, {"entries": ["低功耗与自整流阻变存储器", "忆阻器存内计算与类脑硬件"]}]},
+    person_zihan_xu: {"name": "许子涵", "role": "硕士研究生", "alt": "许子涵肖像", "sections": [{"entries": ["许子涵现为复旦大学存储与计算课题组（Memory and Computing Group）硕士研究生。", "他于2024年在南京理工大学获得电子科学与技术的工学学士学位，他于2024年开始在复旦大学攻读硕士学位。", "项目参与：参与基于新型存储器的存算一体及神经形态计算系统研发，主要负责FPGA开发、软硬件协同设计。", "兴趣爱好：音乐，足球。", "个人slogan：跑起来才有风。"]}, {"entries": ["类脑系统设计与开发", "DVS视觉应用"]}]},
     person_jinhao_liang: {"name": "梁晋豪", "role": "博士研究生", "alt": "梁晋豪肖像", "sections": [{"entries": ["复旦大学存储与计算课题组博士研究生，本科毕业于复旦大学微电子学院。"]}, {"entries": ["脉冲神经网络算法优化", "RRAM基存算一体技术研究", "神经形态计算芯片设计"]}]},
     person_jin_xin: {"name": "辛津", "role": "博士研究生", "alt": "辛津肖像", "sections": [{"entries": ["辛津现为复旦大学存储与计算课题组（Memory and Computing Group）博士研究生。", "他于2024年在安徽大学获得微电子科学与工程专业的工学学士学位，并于2024年开始在复旦大学攻读博士学位。", "荣誉与奖励：曾获得3项荣誉与奖励。", "兴趣爱好：电子竞技。", "个人 Slogan：Clock no gate."]}, {"entries": ["类脑芯片架构设计"]}]},
     person_jialu_zheng: {"name": "郑嘉璐", "role": "博士研究生", "alt": "郑嘉璐肖像", "sections": [{"entries": ["郑嘉璐现为复旦大学存储与计算课题组（Memory and Computing Group）博士研究生。", "她于2026年在深圳大学获得微电子科学与工程的工学学士学位，于2026年开始在复旦大学攻读博士学位。", "荣誉与奖励：曾获中国大学生计算机设计大赛国家级二等奖。", "兴趣爱好：音乐、摄影"]}, {"entries": ["基于新型存储器的类脑芯片设计"]}]},
@@ -296,6 +299,9 @@ const zhContent = {
 
 // Automatically added profile card translations.
 const addedProfileCards = {
+  "jiwei-li.html": {"name": "李继伟", "role": "硕士研究生", "alt": "李继伟肖像"},
+  "liming-liu.html": {"name": "刘力铭", "role": "硕士研究生", "alt": "刘力铭肖像"},
+  "zihan-xu.html": {"name": "许子涵", "role": "硕士研究生", "alt": "许子涵肖像"},
   "jinhao-liang.html": {"name": "梁晋豪", "role": "博士研究生", "alt": "梁晋豪肖像"},
   "jin-xin.html": {"name": "辛津", "role": "博士研究生", "alt": "辛津肖像"},
   "jialu-zheng.html": {"name": "郑嘉璐", "role": "博士研究生", "alt": "郑嘉璐肖像"},
