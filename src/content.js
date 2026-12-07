@@ -62,7 +62,6 @@ export const siteContent = {
   peopleGroups: [
     { title: "Postdoctoral Researchers", members: [{ name: "Postdoctoral researcher", role: "Profile to be confirmed", placeholder: true }] },
     { title: "Doctoral Students", members: [
-      { name: "Chenyang Li", role: "Doctoral student", image: "assets/images/people/chenyang-li.jpg", alt: "Portrait of Chenyang Li", profile: "chenyang-li.html" },
       { name: "Yiwen Zhu", role: "Doctoral student", image: "assets/images/people/yiwen-zhu.jpg", alt: "Portrait of Yiwen Zhu", profile: "yiwen-zhu.html" },
       {"name": "Siyuan Ouyang", "role": "Doctoral student", "image": "assets/images/people/siyuan-ouyang.jpg", "alt": "Portrait of Siyuan Ouyang", "profile": "siyuan-ouyang.html"},
       {"name": "Jinhao Liang", "role": "Doctoral student", "image": "assets/images/people/jinhao-liang.png", "alt": "Portrait of Jinhao Liang", "profile": "jinhao-liang.html"},
@@ -87,6 +86,7 @@ export const siteContent = {
     ] },
     { title: "Alumni", members: [
       {"name": "Fangduo Zhu", "role": "Doctoral graduate", "image": "assets/images/people/victor-zhu.jpg", "alt": "Portrait of Fangduo Zhu", "profile": "victor-zhu.html"},
+      { name: "Chenyang Li", role: "Doctoral graduate", image: "assets/images/people/chenyang-li.jpg", alt: "Portrait of Chenyang Li", profile: "chenyang-li.html" },
       { name: "Alumnus / alumna", role: "Profile to be confirmed", placeholder: true },
       { name: "Alumnus / alumna", role: "Profile to be confirmed", placeholder: true },
       { name: "Alumnus / alumna", role: "Profile to be confirmed", placeholder: true },
@@ -108,10 +108,10 @@ export const siteContent = {
     person_siyuan_ouyang: {"kind": "student", "name": "Siyuan Ouyang", "role": "Doctoral student", "affiliation": "Memory and Computing Group · Fudan University", "image": "assets/images/people/siyuan-ouyang.jpg", "alt": "Portrait of Siyuan Ouyang", "email": "22112020150@m.fudan.edu.cn", "sections": [{"heading": "Introduction", "type": "biography", "entries": ["Siyuan Ouyang received the B.Eng. degree in Materials Physics from Fudan University, Shanghai, China, in 2022. He is currently pursuing the Ph.D. degree in the Memory and Computing Group at Fudan University.", "His research focuses on emerging memory technologies and energy-efficient circuits and architectures for neuromorphic computing. His research interests include MRAM-based in-memory computing, spiking neural networks, neuromorphic circuit design, and algorithm–hardware co-design for energy-efficient AI accelerators.", "He has published two papers as first author, one at IEDM 2026 and the other in IEEE Transactions on Circuits and Systems II: Express Briefs (TCAS-II)."]}, {"heading": "Research interests", "type": "list", "entries": ["MRAM-based in-memory computing", "Algorithm–hardware co-design for spiking Transformer accelerators", "Algorithm–hardware co-design for brain-inspired control in embodied AI"]}]},
     person_yiheng_fang: {"kind": "student", "name": "Yiheng Fang", "role": "Doctoral student", "affiliation": "Memory and Computing Group · Fudan University", "image": "assets/images/people/yiheng-fang.png", "alt": "Portrait of Yiheng Fang", "email": "25113040131@m.fudan.edu.cn", "sections": [{"heading": "Introduction", "type": "biography", "entries": ["Yiheng Fang is currently a doctoral student in the Memory and Computing Group at Fudan University.\nHe received his Bachelor of Engineering degree in Electronic Science and Technology from the University of Electronic Science and Technology of China (UESTC) in 2025.\nHe began his doctoral studies at Fudan University in 2025."]}, {"heading": "Research interests", "type": "list", "entries": ["Neuromorphic chip architecture design"]}]},
     chenyangLi: {
-      kind: "student", name: "Chenyang Li", role: "Doctoral student", affiliation: "Memory and Computing Group · Fudan University", image: "assets/images/people/chenyang-li.jpg", alt: "Portrait of Chenyang Li", email: "xumengzhang@fudan.edu.cn", emailLabel: "Group contact email",
+      kind: "student", name: "Chenyang Li", role: "Doctoral graduate", affiliation: "Memory and Computing Group · Fudan University", image: "assets/images/people/chenyang-li.jpg", alt: "Portrait of Chenyang Li", email: "xumengzhang@fudan.edu.cn", emailLabel: "Group contact email",
       sections: [
         { heading: "Introduction", type: "biography", entries: [
-          "Chenyang Li is a doctoral student in the Memory and Computing Group at Fudan University. His research interests include work on a network-on-chip spiking architecture for spike sorting, an RRAM-based spiking processor, and low-leakage digital circuits."
+          "Chenyang Li is a doctoral graduate of the Memory and Computing Group at Fudan University. His research interests include work on a network-on-chip spiking architecture for spike sorting, an RRAM-based spiking processor, and low-leakage digital circuits."
         ] },
         { heading: "Research interests", type: "list", entries: [
           "Spiking neural network processors and on-chip communication",
