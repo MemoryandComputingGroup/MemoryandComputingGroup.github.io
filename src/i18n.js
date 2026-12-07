@@ -3,6 +3,8 @@ export const languageStorageKey = "qiliu-language";
 // Source-language strings are exact keys so new or changed English copy remains visible
 // until a matching Chinese translation is reviewed.
 const zhText = {
+  "Fangduo Zhu | Fudan Memory and Computing Group": "朱方铎 | 复旦大学存储与计算课题组",
+  "Profile of Fangduo Zhu at the Memory and Computing Group, Fudan University.": "复旦大学存储与计算课题组博士毕业生朱方铎的个人介绍。",
   "Skip to content": "跳转到正文",
   "Back to top": "返回顶部",
   "Toggle navigation": "切换导航菜单",
@@ -233,6 +235,7 @@ const zhContent = {
     },
   ],
   profiles: {
+    person_victor_zhu: {"name": "朱方铎", "role": "博士毕业生", "alt": "朱方铎肖像", "sections": [{"entries": ["他的研究兴趣在于事件相机信号处理，类脑计算算法与电路协同设计。他的日常爱好是侃大山。"]}, {"entries": ["事件相机处理算法与电路", "类脑计算"]}]},
     person_jiwei_li: {"name": "李继伟", "role": "硕士研究生", "alt": "李继伟肖像", "sections": [{"entries": ["李继伟现为复旦大学存储与计算课题组（Memory and Computing Group）硕士研究生。", "他于2024年在西北工业大学获得材料科学与工程的工学学士学位。", "他于2025年开始在复旦大学攻读硕士学位。"]}, {"entries": ["神经形态器件与集成"]}]},
     person_liming_liu: {"name": "刘力铭", "role": "硕士研究生", "alt": "刘力铭肖像", "sections": [{"entries": ["刘力铭现就读于复旦大学集成电路与微纳电子创新学院，本科专业为电子信息工程。", "目前，他主要研究氧化铪（HfO₂）基阻变存储器（RRAM），开展 TiN/HfO₂/Ru 等器件的磁控溅射制备与直流、脉冲电学测试。并关注如何将器件实验结果用于忆阻器阵列的读写电路设计。"]}, {"entries": ["低功耗与自整流阻变存储器", "忆阻器存内计算与类脑硬件"]}]},
     person_zihan_xu: {"name": "许子涵", "role": "硕士研究生", "alt": "许子涵肖像", "sections": [{"entries": ["许子涵现为复旦大学存储与计算课题组（Memory and Computing Group）硕士研究生。", "他于2024年在南京理工大学获得电子科学与技术的工学学士学位，他于2024年开始在复旦大学攻读硕士学位。", "项目参与：参与基于新型存储器的存算一体及神经形态计算系统研发，主要负责FPGA开发、软硬件协同设计。", "兴趣爱好：音乐，足球。", "个人slogan：跑起来才有风。"]}, {"entries": ["类脑系统设计与开发", "DVS视觉应用"]}]},
@@ -299,6 +302,7 @@ const zhContent = {
 
 // Automatically added profile card translations.
 const addedProfileCards = {
+  "victor-zhu.html": {"name": "朱方铎", "role": "博士毕业生", "alt": "朱方铎肖像"},
   "jiwei-li.html": {"name": "李继伟", "role": "硕士研究生", "alt": "李继伟肖像"},
   "liming-liu.html": {"name": "刘力铭", "role": "硕士研究生", "alt": "刘力铭肖像"},
   "zihan-xu.html": {"name": "许子涵", "role": "硕士研究生", "alt": "许子涵肖像"},
