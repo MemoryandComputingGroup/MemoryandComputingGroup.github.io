@@ -211,6 +211,16 @@ export const siteContent = {
 // },
 
     {
+      type: "Conference Paper",
+      authors: "Chenyang Li, Keji Zhou, Jin Xin, Wenkui Zhang, Chixiao Chen, Jianguo Yang, Xumeng Zhang, Qi Liu, and Ming Liu",
+      journal: "2026 IEEE European Solid-State Electronics Research Conference (ESSERC), pp. 501–504",
+      area: 3,
+      title: "A 28nm 129.5fJ/Bit Embedded RRAM Macro with Cross-Coupled Sensing Scheme for Robust Near-Threshold Reading",
+      year: "2026",
+      doi: "10.1109/ESSERC71398.2026.11781873",
+      url: "https://doi.org/10.1109/ESSERC71398.2026.11781873",
+    },
+    {
       type: "Journal article",
       authors: "Yifan Li, Dongzi Yang, Pei Chen, Yan Chen, Wenkui Zhang, Ming Wang, Hao Jiang, Xianzhe Chen, Xumeng Zhang, and Qi Liu",
       journal: "IEEE Electron Device Letters",
