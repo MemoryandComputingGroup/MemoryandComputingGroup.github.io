@@ -237,6 +237,7 @@ const zhContent = {
     },
   ],
   profiles: {
+    person_xinxu_lin: {"name": "林新旭", "role": "博士研究生", "alt": "林新旭肖像", "sections": [{"entries": ["林新旭于2024年获四川大学软件工程专业工学学士学位，现为复旦大学集成电路与微纳电子创新学院存储与计算课题组博士研究生。", "研究方向包括脉冲神经网络（SNN）算法，以及面向边缘设备的低功耗类脑计算系统软硬件协同设计。"]}, {"entries": ["脉冲神经网络", "软硬件协同开发"]}]},
     person_victor_zhu: {"name": "朱方铎", "role": "博士毕业生", "alt": "朱方铎肖像", "sections": [{"entries": ["他的研究兴趣在于事件相机信号处理，类脑计算算法与电路协同设计。他的日常爱好是侃大山。"]}, {"entries": ["事件相机处理算法与电路", "类脑计算"]}]},
     person_jiwei_li: {"name": "李继伟", "role": "硕士研究生", "alt": "李继伟肖像", "sections": [{"entries": ["李继伟现为复旦大学存储与计算课题组（Memory and Computing Group）硕士研究生。", "他于2024年在西北工业大学获得材料科学与工程的工学学士学位。", "他于2025年开始在复旦大学攻读硕士学位。"]}, {"entries": ["神经形态器件与集成"]}]},
     person_liming_liu: {"name": "刘力铭", "role": "硕士研究生", "alt": "刘力铭肖像", "sections": [{"entries": ["刘力铭现就读于复旦大学集成电路与微纳电子创新学院，本科专业为电子信息工程。", "目前，他主要研究氧化铪（HfO₂）基阻变存储器（RRAM），开展 TiN/HfO₂/Ru 等器件的磁控溅射制备与直流、脉冲电学测试。并关注如何将器件实验结果用于忆阻器阵列的读写电路设计。"]}, {"entries": ["低功耗与自整流阻变存储器", "忆阻器存内计算与类脑硬件"]}]},
@@ -304,6 +305,7 @@ const zhContent = {
 
 // Automatically added profile card translations.
 const addedProfileCards = {
+  "xinxu-lin.html": {"name": "林新旭", "role": "博士研究生", "alt": "林新旭肖像"},
   "victor-zhu.html": {"name": "朱方铎", "role": "博士毕业生", "alt": "朱方铎肖像"},
   "jiwei-li.html": {"name": "李继伟", "role": "硕士研究生", "alt": "李继伟肖像"},
   "liming-liu.html": {"name": "刘力铭", "role": "硕士研究生", "alt": "刘力铭肖像"},
