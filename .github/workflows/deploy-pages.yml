@@ -26,10 +26,9 @@ jobs:
         with:
           enablement: true
       - name: Build static site
-        shell: pwsh
         env:
           GA4_MEASUREMENT_ID: G-265XWDNVZ6
-        run: ./build.ps1
+        run: python3 build.py
       - name: Upload static site
         uses: actions/upload-pages-artifact@v4
         with:

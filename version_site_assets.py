@@ -21,7 +21,8 @@ def version_file(file):
         text = file.read_text(encoding="utf-8")
         updated = version_urls(text, file)
         if updated != text:
-            file.write_text(updated, encoding="utf-8", newline="")
+            with file.open("w", encoding="utf-8", newline="") as handle:
+                handle.write(updated)
     version = sha256(file.read_bytes()).hexdigest()[:16]
     processing.remove(file)
     versions[file] = version
@@ -44,5 +45,6 @@ def version_urls(text, source):
 
 for page in root.glob("*.html"):
     content = page.read_text(encoding="utf-8")
-    page.write_text(version_urls(content, page), encoding="utf-8", newline="")
+    with page.open("w", encoding="utf-8", newline="") as handle:
+        handle.write(version_urls(content, page))
 print(f"Versioned {len(versions)} local assets across the built site.")

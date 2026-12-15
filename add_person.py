@@ -193,12 +193,8 @@ const addedProfileCards = {};
             item.unlink(missing_ok=True)
         raise
     print("Profile added. Review the profile and People page in English and Chinese.")
-    shell = shutil.which("pwsh") or shutil.which("powershell")
-    if not shell:
-        print("Preview unavailable: PowerShell is required to build the website.")
-        return
     try:
-        subprocess.run([shell, "-NoProfile", "-File", str(root / "build.ps1")], cwd=root, check=True)
+        subprocess.run([sys.executable, str(root / "build.py")], cwd=root, check=True)
     except subprocess.CalledProcessError:
         print("Preview build failed; the new profile files remain available for review.")
         return
